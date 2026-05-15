@@ -28,7 +28,7 @@ import { getActiveAcademicPeriod } from "../services/periodService";
 
 // ✅ SIDEBAR
 import AdminSidebar, { drawerWidth } from "../components/AdminSidebar";
-import { listCareerCards, type CareerCardDto } from "../services/adminCareerCardsService";
+import { listCareerCards} from "../services/adminCareerCardsService";
 import { useActivePeriod } from "../hooks/useActivePeriod";
 import { useTheme, useMediaQuery } from "@mui/material";
 
@@ -43,6 +43,7 @@ import {
 import LogoutIcon from "@mui/icons-material/Logout";
 import DeleteIcon from "@mui/icons-material/Delete";
 import { Typography as MuiTypography, Button as MuiButton } from "@mui/material";
+import type { CareerCardDto } from "../utils/typesService";
 
 const { Title, Text } = Typography;
 const VERDE_INSTITUCIONAL = "#008B8B";

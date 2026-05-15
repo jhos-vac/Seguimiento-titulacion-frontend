@@ -1,12 +1,5 @@
 import { api } from "../api/api";
-
-export type CareerCardDto = {
-  id: number;
-  name: string;
-  color: string | null;
-  coverImage: string | null;   // filename que guardas en DB
-  studentsCount: number;
-};
+import type { CareerCardDto } from "../utils/typesService";
 
 // Lista tarjetas (filtra por periodo si mandas periodId)
 export async function listCareerCards(periodId?: number) {

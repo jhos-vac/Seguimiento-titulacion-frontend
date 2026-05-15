@@ -1,6 +1,7 @@
 import { Button, Card, Table, Tag, Typography, message } from "antd";
 import { useEffect, useState } from "react";
-import { activateAcademicPeriod, listAcademicPeriods, type AcademicPeriodDto } from "../services/periodService";
+import { activateAcademicPeriod, listAcademicPeriods } from "../services/periodService";
+import type { AcademicPeriodDto } from "../utils/typesService";
 
 const { Title } = Typography;
 const VERDE = "#008B8B";

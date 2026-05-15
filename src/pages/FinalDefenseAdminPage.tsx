@@ -48,7 +48,7 @@ import { esES } from '@mui/x-date-pickers/locales';
 import dayjs, { Dayjs } from "dayjs";
 
 import { listCareers } from "../services/careerService";
-import type { CareerDto } from "../services/careerService";
+
 
 import {
   adminFinalCreateWindow,
@@ -60,18 +60,15 @@ import {
   adminFinalListJuries,
   adminFinalCreateBooking,
   adminFinalUploadRubric,
-  type FinalDefenseWindowDto,
-  type FinalDefenseSlotDto,
-  type FinalDefenseStudentMiniDto,
-  type JuryUserDto,
 } from "../services/finalDefenseService";
 import JuriesSelector from "../components/JuriesSelector";
 
 import AdminSidebar from "../components/AdminSidebar";
 import { logout } from "../services/authService";
-import { listCareerCards, type CareerCardDto } from "../services/adminCareerCardsService";
+import { listCareerCards } from "../services/adminCareerCardsService";
 import { useActivePeriod } from "../hooks/useActivePeriod";
 import { useQuery } from "@tanstack/react-query";
+import type { CareerCardDto, CareerDto, FinalDefenseSlotDto, FinalDefenseStudentMiniDto, FinalDefenseWindowDto, JuryUserDto } from '../utils/typesService';
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

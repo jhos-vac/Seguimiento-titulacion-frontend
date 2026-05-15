@@ -1,17 +1,8 @@
 // src/services/coordinatorLookupService.ts
 import { api } from "../api/api";
+import type { CareerOption, UserOption } from "../utils/typesService";
 
-export type UserOption = {
-  id: number;
-  fullName: string;
-  username: string;
-  email: string;
-};
 
-export type CareerOption = {
-  id: number;
-  name: string;
-};
 
 export async function listTutorsForCoordinator(periodId: number): Promise<UserOption[]> {
   const res = await api.get<any[]>("/coordinator/tutors", {

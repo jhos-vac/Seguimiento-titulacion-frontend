@@ -53,10 +53,10 @@ import {
   createTutorObservation,
 } from "../services/tutorService";
 import { deleteIncident } from "../services/incidentManageService";
-import type { StudentDetailDto } from "../services/tutorService";
 import SendEmailModal from "../components/SendEmailModal";
 import EditIncidentModal from "../components/EditIncidentModal";
 import TutorSidebar from "../components/TutorSidebar/TutorSidebar";
+import type { StudentDetailDto } from '../utils/typesService';
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

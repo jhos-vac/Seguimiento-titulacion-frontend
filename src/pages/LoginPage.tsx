@@ -43,7 +43,7 @@ import Enfermeria from "../assets/imagenes-Tec/Enfermeria.jpeg";
 import Electricidad from "../assets/imagenes-Tec/Electricidad.jpeg";
 
 import { forgotPassword } from "../services/authService";
-import type { UserResponse } from "../services/adminUserService";
+import type { UserResponse } from "../utils/typesService";
 
 type LoginValues = { username: string; password: string };
 type LoginResponse = { token: string };

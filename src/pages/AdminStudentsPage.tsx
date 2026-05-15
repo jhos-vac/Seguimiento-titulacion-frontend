@@ -41,17 +41,16 @@ import { DatePicker } from "@mui/x-date-pickers/DatePicker";
 import { MobileDatePicker } from "@mui/x-date-pickers/MobileDatePicker";
 
 import { importStudentsXlsx, listStudents } from "../services/adminStudentService";
-import type { AdminStudentRow } from "../services/adminStudentService";
+
 import { logout } from "../services/authService";
 import { createCareer } from "../services/careerService";
 import { api } from "../api/api";
 import {
   createAcademicPeriod,
   listAcademicPeriods,
-  type AcademicPeriodDto,
   activateAcademicPeriod,
 } from "../services/periodService";
-import { listCareerCards, type CareerCardDto } from "../services/adminCareerCardsService";
+import { listCareerCards } from "../services/adminCareerCardsService";
 
 import AssignCareerModal from "../components/AssignCareerModal";
 import CreateUserModal from "../components/CreateUserModal";
@@ -62,6 +61,7 @@ import GeneralListSection from "../components/GeneralListSection";
 
 import { useActivePeriod } from "../hooks/useActivePeriod";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
+import type { AcademicPeriodDto, AdminStudentRow, CareerCardDto } from "../utils/typesService";
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

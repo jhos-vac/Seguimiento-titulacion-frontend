@@ -30,10 +30,10 @@ import {
 
 import { Logout as LogoutIcon, SyncRounded, Menu as MenuIcon } from "@mui/icons-material";
 import { logout } from "../services/authService";
-import type { CoordinatorStudentRow } from "../services/coordinatorService";
 import { listCoordinatorStudents } from "../services/coordinatorService";
 import { getActiveAcademicPeriod } from "../services/periodService";
 import CoordinatorSidebar from "../components/Coordinatorsidebar/Coordinatorsidebar";
+import type { CoordinatorStudentRow } from "../utils/typesService";
 
 const VERDE = "#008B8B";
 

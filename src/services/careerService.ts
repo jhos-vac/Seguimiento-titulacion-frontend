@@ -1,6 +1,6 @@
 import { api } from "../api/api";
+import type { CareerDto } from "../utils/typesService";
 
-export type CareerDto = { id: number; name: string; imageUrl?: string };
 
 // Tu función actual para listar
 export async function listCareers() {

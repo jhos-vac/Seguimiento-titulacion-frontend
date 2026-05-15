@@ -15,8 +15,6 @@ import {
 } from "@mui/icons-material";
 import { useForm, Controller } from "react-hook-form";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
-
-import type { UserOption, CareerOption } from "../services/adminLookupService";
 import { listUsersByRole, listCareers } from "../services/adminLookupService";
 import { assignByCareer } from "../services/adminAssignService";
 import { useActivePeriod } from "../hooks/useActivePeriod";

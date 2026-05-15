@@ -1,16 +1,9 @@
 import { api } from "../api/api";
 // Importamos esto para la reactividad (asegúrate de tener instalado @tanstack/react-query)
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-
-export type UpdateIncidentRequest = {
-  stage: string;
-  date: string;   // "YYYY-MM-DD"
-  reason: string;
-  action: string;
-};
+import type { UpdateIncidentRequest } from "../utils/typesService";
 
 // --- TU LÓGICA ORIGINAL (MANTENIDA INTACTA) ---
-
 export async function updateIncident(
   studentId: number,
   incidentId: number,

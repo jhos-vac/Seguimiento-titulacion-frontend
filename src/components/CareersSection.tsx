@@ -20,10 +20,9 @@ import PhotoIcon from "@mui/icons-material/Photo";
 import PaletteIcon from "@mui/icons-material/Palette";
 import ViewModuleIcon from "@mui/icons-material/ViewModule";
 import { useMemo, useState } from "react";
-
-import type { CareerCardDto } from "../services/adminCareerCardsService";
 import { api } from "../api/api";
 import { uploadCareerCover } from "../services/adminCareerCardsService";
+import type { CareerCardDto } from "../utils/typesService";
 
 type Props = {
   verde: string;

@@ -1,12 +1,6 @@
 import { api } from "../api/api";
+import type { CareerCardDto } from "../utils/typesService";
 
-export type CareerCardDto = {
-  id: number;
-  name: string;
-  color?: string | null;
-  coverImage?: string | null;
-  studentsCount: number;
-};
 
 export async function listCareerCards(periodId?: number) {
   const res = await api.get<CareerCardDto[]>("/admin/careers/cards", {

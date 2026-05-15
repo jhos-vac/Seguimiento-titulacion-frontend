@@ -1,51 +1,6 @@
 // src/services/predefenseService.ts
 import { api } from "../api/api";
-
-// ==================== TYPES ====================
-
-export type PredefenseWindowDto = {
-  id: number;
-  academicPeriodId?: number;
-  academicPeriodName?: string;
-  careerId?: number | null;
-  careerName?: string | null;
-  startsAt: string;
-  endsAt: string;
-  isActive: boolean;
-};
-
-export type PredefenseSlotDto = {
-  id: number;
-  windowId?: number;
-  startsAt: string;
-  endsAt: string;
-  bookingId?: number | null;
-  booked?: boolean;
-  studentId?: number | null;      // <-- agregado
-  studentName?: string | null;    // <-- agregado
-};
-
-export type PredefenseBookingDto = {
-  id: number;
-  slotId: number;
-  studentId: number;
-  createdAt?: string;
-};
-
-export type PredefenseObservationDto = {
-  id: number;
-  authorName: string;
-  text: string;
-  createdAt: string;
-};
-
-export type JuryCareerStudentDto = {
-  id: number;
-  dni: string;
-  fullName: string;
-  email: string;
-  status: string;
-};
+import type { JuryCareerStudentDto, PredefenseBookingDto, PredefenseObservationDto, PredefenseSlotDto, PredefenseWindowDto } from "../utils/typesService";
 
 // ==================== HELPERS ====================
 

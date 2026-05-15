@@ -30,9 +30,7 @@ import {
   Assessment as AssessmentIcon,
   Menu as MenuIcon,
 } from "@mui/icons-material";
-
 import { useNavigate, useLocation } from "react-router-dom";
-import type { UserResponse } from "../services/adminUserService";
 
 import {
   juryFinalMyBookings,
@@ -40,11 +38,10 @@ import {
   juryFinalEvaluate,
   juryFinalDownloadActaPdf,
   juryFinalDownloadRubricPdf,
-  type FinalDefenseBookingDto,
-  type FinalDefenseEvaluationDto,
 } from "../services/finalDefenseService";
 import CoordinatorSidebar from "../components/Coordinatorsidebar/Coordinatorsidebar";
 import TutorSidebar from "../components/TutorSidebar/TutorSidebar";
+import type { FinalDefenseBookingDto, FinalDefenseEvaluationDto, UserResponse } from "../utils/typesService";
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

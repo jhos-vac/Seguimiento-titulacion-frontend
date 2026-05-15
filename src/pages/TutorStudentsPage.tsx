@@ -33,11 +33,10 @@ import {
 } from "@mui/icons-material";
 import { useQuery } from "@tanstack/react-query";
 import { logout } from "../services/authService";
-import type { TutorStudentRow } from "../services/tutorService";
 import { listTutorStudents } from "../services/tutorService";
 import { getActiveAcademicPeriod } from "../services/periodService";
 import TutorSidebar from "../components/TutorSidebar/TutorSidebar";
-import type { UserResponse } from "../services/adminUserService";
+import type { TutorStudentRow, UserResponse } from "../utils/typesService";
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 
