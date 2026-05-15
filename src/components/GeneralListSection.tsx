@@ -19,8 +19,7 @@ import {
 
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import SearchRoundedIcon from "@mui/icons-material/SearchRounded";
-import type { CareerCardDto } from "../services/adminCareerCardsService";
-import type { AdminStudentRow } from "../services/adminStudentService";
+import type { AdminStudentRow, CareerCardDto } from "../utils/typesService";
 
 type Props = {
   verde: string;

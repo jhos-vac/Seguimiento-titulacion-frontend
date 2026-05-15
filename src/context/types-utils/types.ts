@@ -1,0 +1,1 @@
+export type MeDto = { username: string; roles: string[] };

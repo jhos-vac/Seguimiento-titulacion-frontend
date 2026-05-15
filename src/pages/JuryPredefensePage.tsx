@@ -43,10 +43,7 @@ import { LocalizationProvider } from "@mui/x-date-pickers/LocalizationProvider";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import { esES } from "@mui/x-date-pickers/locales";
 import dayjs, { Dayjs } from "dayjs";
-
-import type { UserResponse } from "../services/adminUserService";
 import { listCareers } from "../services/careerService";
-import type { CareerDto } from "../services/careerService";
 import {
   juryListStudentsByCareer,
   juryListWindowsByCareer,
@@ -57,6 +54,7 @@ import {
 } from "../services/predefenseService";
 import CoordinatorSidebar from "../components/Coordinatorsidebar/Coordinatorsidebar";
 import TutorSidebar from "../components/TutorSidebar/TutorSidebar";
+import type { CareerDto, UserResponse } from '../utils/typesService';
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

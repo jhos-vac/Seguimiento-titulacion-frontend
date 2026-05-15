@@ -59,13 +59,12 @@ import {
   assignProject,
 } from "../services/coordinatorStudentService";
 import { deleteIncident } from "../services/incidentManageService";
-import type { StudentDetailDto } from "../services/coordinatorStudentService";
 import { listTutorsForCoordinator } from "../services/coordinatorLookupService";
-import type { UserOption } from "../services/adminLookupService";
 import SendEmailModal from "../components/SendEmailModal";
 import EditIncidentModal from "../components/EditIncidentModal";
 import { getActiveAcademicPeriod } from "../services/periodService";
 import CoordinatorSidebar from "../components/Coordinatorsidebar/Coordinatorsidebar";
+import type { StudentDetailDto, UserOption } from "../utils/typesService";
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

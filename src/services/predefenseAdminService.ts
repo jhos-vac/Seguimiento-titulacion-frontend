@@ -1,22 +1,7 @@
 import { api } from "../api/api";
+import type { CreatePredefenseWindowRequest, PredefenseWindowDto } from "../utils/typesService";
 
-export type CreatePredefenseWindowRequest = {
-  academicPeriodId?: number;   // opcional (si no mandas, usa el activo)
-  careerId?: number | null;    // null = todas las carreras
-  startsAt: string;            // ISO string
-  endsAt: string;              // ISO string
-};
 
-export type PredefenseWindowDto = {
-  id: number;
-  academicPeriodId: number;
-  academicPeriodName?: string;
-  careerId?: number | null;
-  careerName?: string | null;
-  startsAt: string;
-  endsAt: string;
-  isActive: boolean;
-};
 
 export async function createWindow(req: CreatePredefenseWindowRequest) {
   const res = await api.post<PredefenseWindowDto>("/admin/predefense/windows", req);

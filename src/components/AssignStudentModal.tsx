@@ -10,10 +10,10 @@ import {
   Person as PersonIcon,
 } from "@mui/icons-material";
 import { useForm, Controller } from "react-hook-form";
-import type { UserOption } from "../services/adminLookupService";
 import { listUsersByRole } from "../services/adminLookupService";
 import { assignStudent } from "../services/adminAssignService";
 import { useActivePeriod } from "../hooks/useActivePeriod";
+import type { UserOption } from "../utils/typesService";
 
 const VERDE = "#008B8B";
 

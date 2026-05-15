@@ -5,7 +5,6 @@ import { useMemo, useState, useCallback } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { listStudents } from "../services/adminStudentService";
 import { listCareerCards } from "../services/adminCareerCardsService";
-import type { AdminStudentRow } from "../services/adminStudentService";
 import { logout } from "../services/authService";
 import {
   SearchOutlined, UserSwitchOutlined,
@@ -36,6 +35,7 @@ import { useQuery } from "@tanstack/react-query";
 
 import AssignStudentModal from "../components/AssignStudentModal";
 import AdminSidebar from "../components/AdminSidebar";
+import type { AdminStudentRow } from "../utils/typesService";
 
 const { Text } = Typography;
 const { Option } = Select;

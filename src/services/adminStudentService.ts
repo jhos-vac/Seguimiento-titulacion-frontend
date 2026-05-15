@@ -1,35 +1,5 @@
 import { api } from "../api/api";
-
-export type ImportBatchResponse = {
-  batchId: number;
-  status: string;
-  fileName: string;
-  totalRows: number;
-  insertedRows: number;
-  updatedRows: number;
-  failedRows: number;
-};
-
-export type AdminStudentRow = {
-  id: number;
-  dni: string;
-  firstName: string;
-  lastName: string;
-  email: string;
-  corte: string;
-  section: string;
-  modality?: string | null;
-
-  career: string;      // ya lo tenías
-  careerId?: number | null; // ✅ NUEVO (viene del backend)
-
-  titulationType: string;
-  status: string;
-  incidentCount: number;
-  observationCount: number;
-  academicPeriodName: string;
-};
-
+import type { AdminStudentRow, ImportBatchResponse } from "../utils/typesService";
 
 export async function importStudentsXlsx(file: File, academicPeriodId: number) {
   const fd = new FormData();

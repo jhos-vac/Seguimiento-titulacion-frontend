@@ -1,18 +1,7 @@
 import { api } from "../api/api";
+import type { AcademicPeriodDto, CreateAcademicPeriodRequest, PeriodSummaryRow } from "../utils/typesService";
 
-export type AcademicPeriodDto = {
-  id: number;
-  name: string;
-  startDate: string; // "2026-01-01"
-  endDate: string;   // "2026-06-30"
-  isActive: boolean;
-};
 
-export type CreateAcademicPeriodRequest = {
-  startDate: string; // "YYYY-MM-DD"
-  endDate: string;   // "YYYY-MM-DD"
-  isActive: boolean;
-};
 
 // ✅ lista (admin)
 export async function listAcademicPeriods(onlyActive?: boolean): Promise<AcademicPeriodDto[]> {
@@ -45,14 +34,7 @@ export async function getActiveAcademicPeriod(): Promise<AcademicPeriodDto | nul
 }
 
 // ✅ resumen (admin)
-export type PeriodSummaryRow = {
-  id: number;
-  name: string;
-  startDate: string;
-  endDate: string;
-  isActive: boolean;
-  studentCount: number;
-};
+
 
 export async function getAcademicPeriodSummary(): Promise<PeriodSummaryRow[]> {
   const res = await api.get<PeriodSummaryRow[]>("/admin/academic-periods/summary");

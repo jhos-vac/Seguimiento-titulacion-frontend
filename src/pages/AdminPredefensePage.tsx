@@ -21,13 +21,13 @@ import { renderTimeViewClock } from '@mui/x-date-pickers/timeViewRenderers';
 import dayjs, { Dayjs } from "dayjs";
 
 import { listCareers } from "../services/careerService";
-import type { CareerDto } from "../services/careerService";
 import { adminCreateWindow, adminListWindows, adminCloseWindow } from "../services/predefenseService";
-import { listCareerCards, type CareerCardDto } from "../services/adminCareerCardsService";
+import { listCareerCards } from "../services/adminCareerCardsService";
 import { logout } from "../services/authService";
 import AdminSidebar from "../components/AdminSidebar";
 import { useActivePeriod } from "../hooks/useActivePeriod";
 import { useQuery } from "@tanstack/react-query";
+import type { CareerCardDto, CareerDto } from "../utils/typesService";
 
 const VERDE_INSTITUCIONAL = "#008B8B";
 

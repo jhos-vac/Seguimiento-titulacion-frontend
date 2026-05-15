@@ -1,6 +1,7 @@
 import { Select } from "antd";
 import { useEffect, useState } from "react";
-import { listAcademicPeriods, type AcademicPeriodDto } from "../services/academicPeriodService";
+import { listAcademicPeriods} from "../services/academicPeriodService";
+import type { AcademicPeriodDto } from "../utils/typesService";
 
 type Props = {
   value?: number;
